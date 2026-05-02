@@ -1,0 +1,16 @@
+[project]
+name = "hermes-vibe-trading-plugin"
+version = "1.0.0"
+description = "Hermes Agent plugin for Vibe-Trading API integration"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
